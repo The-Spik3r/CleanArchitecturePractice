@@ -1,0 +1,17 @@
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\bin\Debug\net10.0\Infrastructure.deps.json
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\bin\Debug\net10.0\Infrastructure.dll
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\bin\Debug\net10.0\Infrastructure.pdb
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\bin\Debug\net10.0\Application.dll
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\bin\Debug\net10.0\Domain.dll
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\bin\Debug\net10.0\Application.pdb
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\bin\Debug\net10.0\Domain.pdb
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastructure.dll
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\refint\Infrastructure.dll
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\Infrastructure.pdb
+C:\Users\Nahuel\source\repos\pokemon\Infrastructure\obj\Debug\net10.0\ref\Infrastructure.dll
