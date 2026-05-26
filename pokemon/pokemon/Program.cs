@@ -1,6 +1,6 @@
 
 using Application.Services.Pokemon;
-
+using Infrastructure.External.PokemonApi;
 namespace pokemon
 {
     public class Program
@@ -20,6 +20,13 @@ namespace pokemon
             // inyections
             builder.Services.AddScoped<IPokemonService, PokemonService>();
 
+            // Configurar HttpClient para IPokemonExternalClient
+            builder.Services.AddHttpClient("pokeHttpClient",
+            client =>
+            {
+                client.BaseAddress = new Uri("https://pokeapi.co/api/v2");
+                client.DefaultRequestHeaders.Add("Accept", "application/json");
+            });
 
             var app = builder.Build();
 

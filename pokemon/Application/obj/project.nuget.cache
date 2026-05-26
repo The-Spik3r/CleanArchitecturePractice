@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "E/Z5S04qQDI=",
+  "dgSpecHash": "TY0yJxoAgwM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Nahuel\\source\\repos\\pokemon\\Application\\Application.csproj",
+  "projectFilePath": "C:\\Users\\Nahuel\\source\\repos\\CleanArchitecture\\pokemon\\Application\\Application.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

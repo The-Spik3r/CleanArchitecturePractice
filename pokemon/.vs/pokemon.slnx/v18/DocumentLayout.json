@@ -1,12 +1,54 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Nahuel\\source\\repos\\pokemon\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\Nahuel\\source\\repos\\CleanArchitecture\\pokemon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\nahuel\\source\\repos\\cleanarchitecture\\pokemon\\infrastructure\\external\\pokemonapi\\pokemonexternal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\external\\pokemonapi\\pokemonexternal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EF77F95-4691-D5B7-6DC2-8DC5D89E8136}|pokemon\\pokemon.csproj|c:\\users\\nahuel\\source\\repos\\cleanarchitecture\\pokemon\\pokemon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EF77F95-4691-D5B7-6DC2-8DC5D89E8136}|pokemon\\pokemon.csproj|solutionrelative:pokemon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PokemonExternal.cs",
+              "DocumentMoniker": "C:\\Users\\Nahuel\\source\\repos\\CleanArchitecture\\pokemon\\Infrastructure\\External\\PokemonApi\\PokemonExternal.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\External\\PokemonApi\\PokemonExternal.cs",
+              "ToolTip": "C:\\Users\\Nahuel\\source\\repos\\CleanArchitecture\\pokemon\\Infrastructure\\External\\PokemonApi\\PokemonExternal.cs",
+              "RelativeToolTip": "Infrastructure\\External\\PokemonApi\\PokemonExternal.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAawBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:24:27.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nahuel\\source\\repos\\CleanArchitecture\\pokemon\\pokemon\\Program.cs",
+              "RelativeDocumentMoniker": "pokemon\\Program.cs",
+              "ToolTip": "C:\\Users\\Nahuel\\source\\repos\\CleanArchitecture\\pokemon\\pokemon\\Program.cs",
+              "RelativeToolTip": "pokemon\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBsAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T04:19:33.257Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
